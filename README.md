@@ -34,3 +34,14 @@ If you are developing a production application, we recommend enabling type-aware
 
 See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
 # e2e-react-demo
+
+
+## E2E テスト（[e2e](https://e2e.com/docs/ja/quickstart)）
+
+```bash
+pnpm install
+pnpm test:e2e                          # 全件（開発サーバーは e2e が起動する）
+pnpm test:e2e tests/welcome.e2e.ts     # モデルを使わないテストのみ
+```
+
+AI のステップ（`tests/agent.*.e2e.ts`）は手元の Claude Code のログイン、または `ANTHROPIC_API_KEY` で実行され、利用枠を消費する。テストケースは [docs/test-cases.md](docs/test-cases.md) を参照。
